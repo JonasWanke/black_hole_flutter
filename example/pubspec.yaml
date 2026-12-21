@@ -10,7 +10,7 @@ dependencies:
     path: ../
   flutter:
     sdk: flutter
-  material_ui: ^1.13.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   supernova:
